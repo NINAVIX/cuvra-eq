@@ -1,5 +1,8 @@
 # Cuvra EQ
 
+[Download Cuvra EQ 1.33 APK](https://github.com/NINAVIX/cuvra-eq/raw/refs/heads/main/downloads/Cuvra-EQ-v1.33-release.apk) · [Source ZIP](downloads/Cuvra-EQ-v1.33-Source.zip) · [Checksums](downloads/Cuvra-EQ-v1.33-SHA256SUMS.txt) · [Release notes](downloads/Cuvra-EQ-v1.33-Release-Notes.md)
+
+
 Cuvra EQ is an independent Android equalizer with music, movie and speech presets, custom curves, and a headphone status card. It uses Android audio effects. Shared-output EQ, surround and Bluetooth battery reporting depend on the phone, output and playback app.
 
 The status card recognizes select Noise Airwave Max models by their Bluetooth names. Noise and Airwave Max identify compatible hardware. Cuvra EQ has no affiliation, sponsorship or endorsement from Noise or the phone manufacturers. The headphone illustrations are generic.

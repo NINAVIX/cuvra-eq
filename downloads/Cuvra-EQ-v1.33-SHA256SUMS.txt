@@ -1,0 +1,2 @@
+ac42c6eb2e240f5932bb8b8025511fa81f12d2f65a912e4cecaf0d1cbeb1b66f  Cuvra-EQ-v1.33-release.apk
+33b0f8f6adbd46439c594aeb4bcb4d1148af56a26e131693dcb72a52b51950a7  Cuvra-EQ-v1.33-Source.zip
